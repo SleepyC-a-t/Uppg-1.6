@@ -7,7 +7,8 @@
 :root {
     --primary: #18212B;
     --secondary: #4B5563;
-    --accent: #566348;
+    --dark-secondary: #333942;
+    --accent: #8ba372;
     --light-background: #F4F5F6;
     --dark-background: #111418;
 }
@@ -28,7 +29,7 @@ header{
     gap: 1dvw;
     padding: 1dvw;
     width: 100dvw;
-    height: 20dvh;
+    height: 30dvh;
 }
 
 .image{
@@ -46,4 +47,33 @@ nav{
     justify-content: center;
     align-items: center;
     gap: 3dvw;
+}
+
+main{
+    display: flex;
+    width: 100dvw;
+    flex-grow: 1;
+}
+
+.seperator{
+    width: 100dvw;
+    height: 0.5dvh;
+    background: var(--primary);
+}
+
+a{
+    text-decoration: none;
+    padding: 0.3rem;
+    background: linear-gradient(to right, var(--secondary), var(--primary));
+    font: 600 0.75rem "Fira Sans", sans-serif;
+    border: 0.25rem solid var(--primary);
+    border-radius: 1rem;
+}
+
+a > p{
+    color: var(--accent)
+}
+
+a:hover{
+    background: var(--dark-secondary);
 }
