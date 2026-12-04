@@ -8,7 +8,7 @@
     --primary: #18212B;
     --secondary: #4B5563;
     --dark-secondary: #333942;
-    --accent: #8ba372;
+    --accent: #2d3424;
     --light-background: #F4F5F6;
     --dark-background: #111418;
 }
@@ -22,6 +22,7 @@ body{
 }
 
 header{
+    background: var(--accent);
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -29,7 +30,7 @@ header{
     gap: 1dvw;
     padding: 1dvw;
     width: 100dvw;
-    height: 30dvh;
+    height: 22dvh;
 }
 
 .image{
@@ -53,6 +54,10 @@ main{
     display: flex;
     width: 100dvw;
     flex-grow: 1;
+    min-height: 75dvh;
+    flex-direction: column;
+    justify-content: top;
+    align-items: center;
 }
 
 .seperator{
@@ -65,15 +70,39 @@ a{
     text-decoration: none;
     padding: 0.3rem;
     background: linear-gradient(to right, var(--secondary), var(--primary));
-    font: 600 0.75rem "Fira Sans", sans-serif;
+    font: 4rem 0.75rem "Fira Sans", sans-serif;
     border: 0.25rem solid var(--primary);
     border-radius: 1rem;
 }
 
 a > p{
-    color: var(--accent)
+    display: grid;
+    place-content: center;
+    width: 10dvw;
+    height: 7.5dvh;
+    color: var(--light-background)
+    
 }
 
 a:hover{
     background: var(--dark-secondary);
+}
+
+
+@media screen and (max-width: 1500px){
+    header{
+        height: 17.5dvh;
+    }
+}
+
+@media screen and (max-width: 1250px){
+    header{
+        height: 15dvh;
+    }
+}
+
+@media screen and (max-width: 800px){
+    header{
+        height: 10dvh;
+    }
 }
