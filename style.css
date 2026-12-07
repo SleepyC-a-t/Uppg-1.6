@@ -8,7 +8,8 @@
     --primary: #18212B;
     --secondary: #4B5563;
     --dark-secondary: #333942;
-    --accent: #2d3424;
+    --accent: oklch(36.967% 0.04613 155.297);
+    --accent2: oklch(42.159% 0.08031 153.151);
     --light-background: #F4F5F6;
     --dark-background: #111418;
 }
@@ -19,10 +20,11 @@ body{
     justify-content: center;
     align-items: center;
     background: var(--light-background);
+    min-height: 100dvh;
 }
 
 header{
-    background: var(--accent);
+    background: linear-gradient(45deg, var(--accent), var(--accent2));
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -51,12 +53,12 @@ nav{
 }
 
 main{
+    gap: 5dvh;
     display: flex;
     width: 100dvw;
     flex-grow: 1;
-    min-height: 75dvh;
     flex-direction: column;
-    justify-content: top;
+    justify-content: space-between;
     align-items: center;
 }
 
@@ -64,6 +66,14 @@ main{
     width: 100dvw;
     height: 0.5dvh;
     background: var(--primary);
+}
+
+footer{
+    width: 100dvw;
+    height: 10dvh;
+    display: grid;
+    place-content: center;
+    background: linear-gradient(45deg, var(--accent2), var(--accent));
 }
 
 a{
@@ -88,6 +98,10 @@ a:hover{
     background: var(--dark-secondary);
 }
 
+
+/*
+    doesn't appear to work
+*/
 
 @media screen and (max-width: 2000px) and (max-height: 1000px){
     header{
