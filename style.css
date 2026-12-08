@@ -60,6 +60,8 @@ main{
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+    padding-left: 7.5dvw;
+    padding-right: 7.5dvw;
 }
 
 .seperator{
@@ -98,6 +100,92 @@ a:hover{
     background: var(--dark-secondary);
 }
 
+.buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background: var(--accent);
+    width: 60dvw;
+}
+
+.information{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info_video{
+    width: 60dvw;
+    height: auto;
+}
+
+h1{
+    font-size: 5dvh;
+}
+
+h2{
+    font-size: 4dvh;
+}
+
+h3{
+    font-size: 3dvh;
+}
+
+i{
+    font-size: 2dvh;
+}
+
+p{
+    font-size: 1.5dvh;
+}
+
+.table{
+    width: 50dvw;
+    height: auto;
+    display: grid;
+    place-content: center;
+    gap: 2%;
+    grid-template-areas: 
+    "aa bb"
+    "divider divider"
+    "cc dd"
+    "ee ff"
+    "gg hh"
+    "ii jj"
+    "kk ll"
+    "mm nn" 
+    "oo pp"
+    "qq rr"
+    "ss tt"
+    "uu vv"
+    ;
+}
+
+.table1{
+    width: 70dvw;
+    height: auto;
+    display: grid;
+    place-content: center;
+    gap: 2%;
+    grid-template-areas: 
+    "aa bb cc"
+    "divider divider divider"
+    "dd ee ff"
+    "gg hh ii"
+    "jj kk ll"
+    "mm nn oo"
+    "qq rr ss"
+    ;
+}
+
+.divide{
+    height: 0.5dvh;
+    width: 100%;
+    background: var(--primary);
+    grid-area: divider;
+}
 
 /*
     doesn't appear to work
@@ -113,16 +201,28 @@ a:hover{
     header{
         height: 17.5dvh;
     }
+    .image{
+    height: 15.5dvh;
+    }
 }
 
 @media screen and (max-width: 1250px){
     header{
         height: 15dvh;
     }
+    .image{
+    height: 13dvh;
+    }
 }
 
 @media screen and (max-width: 800px){
     header{
         height: 10dvh;
+    }
+    .image{
+    height: 8dvh;
+    }
+    .info_video{
+        width: 80dvw;
     }
 }
