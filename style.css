@@ -92,7 +92,7 @@ a > p{
     place-content: center;
     width: 10dvw;
     height: 7.5dvh;
-    color: var(--light-background)
+    color: var(--dark-background)
     
 }
 
@@ -180,11 +180,42 @@ p{
     ;
 }
 
+.table2{
+    width: 70dvw;
+    height: auto;
+    display: grid;
+    place-content: center;
+    gap: 2%;
+    grid-template-areas: 
+    "aa bb"
+    "divider divider"
+    "cc dd"
+    "ee ff"
+    "gg hh"
+    "ii jj"
+    "kk ll"
+    "mm nn"
+    "oo pp"
+    ;
+}
+
 .divide{
     height: 0.5dvh;
     width: 100%;
     background: var(--primary);
     grid-area: divider;
+}
+
+.utbudkort{
+    width: 30dvw;
+    height: 40dvh;
+    gap: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(45deg, var(--accent2), var(--accent));
+    border-radius: 7.5%;
+    padding: 2%;
 }
 
 /*
